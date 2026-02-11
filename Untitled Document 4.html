@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voter Registration Form</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 40px;
+            min-height: 100vh;
+        }
+
+        .form-container {
+            background:green;
+            max-width: 520px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        h2 {
+            text-align: center;
+            color: red;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: 600;
+            color: black;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        input:focus, select:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 6px rgba(102, 126, 234, 0.6);
+            outline: none;
+        }
+
+        button {
+            margin-top: 25px;
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Voter Registration</h2>
+
+    <form id="voterForm">
+        <label for="fullName">Full Name
+            <input type="text" id="fullName" name="fullName" placeholder="Enter full name" required>
+        </label>
+
+        <label for="dob">Date of Birth
+            <input type="date" id="dob" name="dob" required>
+        </label>
+
+        <label for="gender">Gender
+            <select id="gender" name="gender" required>
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </label>
+
+        <label for="address">Address
+            <input type="text" id="address" name="address" placeholder="Enter address" required>
+        </label>
+
+        <label for="citizenship">Citizenship
+            <select id="citizenship" name="citizenship" required>
+                <option value="">Select</option>
+                <option>Citizen</option>
+                <option>Non-Citizen</option>
+            </select>
+        </label>
+
+        <label for="idNumber">ID Number
+            <input type="text" id="idNumber" name="idNumber" placeholder="Government-issued ID" required>
+        </label>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<script>
+    document.getElementById("voterForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        alert("Voter registration submitted successfully!");
+    });
+</script>
+
+</body>
+</html>
+

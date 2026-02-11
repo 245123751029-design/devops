@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voter Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            padding: 40px;
+        }
+        .form-container {
+            background: #fff;
+            max-width: 500px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: #fff;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Voter Registration</h2>
+    <form id="voterForm">
+        <label>Full Name
+            <input type="text" required>
+        </label>
+
+        <label>Date of Birth
+            <input type="date" required>
+        </label>
+
+        <label>Gender
+            <select required>
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </label>
+
+        <label>Address
+            <input type="text" required>
+        </label>
+
+        <label>Citizenship
+            <select required>
+                <option value="">Select</option>
+                <option>Citizen</option>
+                <option>Non-Citizen</option>
+            </select>
+        </label>
+
+        <label>ID Number
+            <input type="text" required>
+        </label>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<script>
+    document.getElementById("voterForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        alert("Voter registration submitted successfully!");
+    });
+</script>
+
+</body>
+</html>
+
